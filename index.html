@@ -6,11 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <div class="header">
-        <img src="" alt="Header logo">
+        <img src="images/logo.webp" alt="Header logo" width="100px">
         <ul>
             <li><a href="">header link one</a></li>
             <li><a href="">leader link two</a></li>
@@ -19,48 +23,66 @@
     </div>
     <div class="container">
         <div class="hero-text">
-            <h1>Pathfinder 2e</h1>
+            <h1 id="pf2">Pathfinder 2e</h1>
             <p>Pathfinder 2e is one of the greatest TTRPGs of all time and I will tell why you should play it. Subscribe
                 to stay tuned.</p>
-            <button id="top">Subscribe</button>
+            <button id="top" onclick="window.location.href='https://store.paizo.com'">Start having fun!</button>
         </div>
-        <img src="" alt="Pathfinder second edition book cover">
+        <img src="images/goblin.jpg" alt="Pathfinder second edition book cover" width="300px">
     </div>
+
     <div class="points">
-        <h2>Why Pathfinder 2e?</h2>
+        <h2 id="point-header">Where to start?</h2>
         <div class="imgs">
             <div class="point">
-                <img src="" alt="">
-                <p class="note"></p>
+                <img src="images/player-core.jpg" alt="Pathfinder second edition player core book" height="200px">
+                <p class="note">Player core book is the most important book in Pathfinder 2e. It has all rules you
+                    need
+                    to play or to run a game.</p>
             </div>
             <div class="point">
-                <img src="" alt="">
-                <p class="note"></p>
+                <img src="images/bestiary.jpg" alt="Pathfinder second edition bestiary book" height="200px">
+                <p class="note">Pathfinder 2e Bestiary is really helpful book for GMs. It makes it easier to run a
+                    game
+                    because you can just look in it and take monsters you like and run a whole adventure with them.
+                </p>
             </div>
             <div class="point">
-                <img src="" alt="">
-                <p class="note"></p>
+                <img src="images/troubles-in-otari.jpg" alt="Pathfinder second edition troubles in otari adventure book"
+                    height="200px">
+                <p class="note">There's another section of cool and useful books for Pathfinder 2e-Adventure books.
+                    They
+                    are really helpful for beginning GMs or someone who wants to play but can't write or has no idea
+                    what to write as an adventure for your players. Adventure can take months to complete.</p>
             </div>
             <div class="point">
-                <img src="" alt="">
-                <p class="note"></p>
+                <img src="images/kingmaker.jpg" alt="Pathfinder second edition kingmaker adventure path book"
+                    height="200px">
+                <p class="note">After adventure book you can take a step further and take Adventure Path book. It's
+                    a
+                    giant campaign book or series of books that contains YEARS of content. It may have new mechanics
+                    or
+                    even whole subsystems that will enrich play through and keep this game interesting whole time.
+                </p>
             </div>
         </div>
     </div>
+
     <div class="quotes">
         <p class="quote">
-
+            There's only one path-in the Future!
         </p>
-        <p class="author"><strong></strong></p>
+        <p class="author"><strong>Myself</strong></p>
     </div>
+
     <div class="call-to-action">
         <div class="container" id="blue">
             <h2 class="call">Depart to your first adventure! Find your own path!</h2>
-            <button id="bottom">Subscribe</button>
+            <button id="bottom" onclick="window.location.href='https://store.paizo.com'">Buy first book!</button>
         </div>
     </div>
     <div class="footer">
-        <p>Copyright © Tenebrea 2025<br>Images by ...</p>
+        <p>Copyright © Tenebrea 2025, Images by Paizo</p>
     </div>
 </body>
 
